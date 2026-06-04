@@ -2,12 +2,12 @@
   "client": "cursor",
   "mcpServers": {
     "sancho": {
-      "command": "/Users/rumi/.local/share/uv/tools/sancho-fetch/bin/sancho",
+      "command": "C:\\Users\\jbard\\Documents\\GitHub\\sancho-fetch\\.venv\\Scripts\\sancho.exe",
       "args": [
         "mcp",
         "serve",
         "--workspace",
-        "/Users/rumi/Documents/GitHub/sancho-fetch/sancho-workspace",
+        "C:\\Users\\jbard\\Documents\\GitHub\\sancho-fetch\\sancho-workspace",
         "--transport",
         "stdio"
       ]

@@ -1,0 +1,8 @@
+{
+  "geography": "metropolitan statistical area/micropolitan statistical area:33460",
+  "year": "2023",
+  "variables": [
+    "NAME",
+    "group(DP05)"
+  ]
+}

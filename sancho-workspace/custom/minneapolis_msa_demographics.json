@@ -1,0 +1,17 @@
+{
+  "geography": "metropolitan statistical area/micropolitan statistical area:33460",
+  "year": "2020",
+  "dataset": "dhc",
+  "variables": [
+    "NAME",
+    "P1_001N",
+    "P2_002N",
+    "P2_005N",
+    "P2_006N",
+    "P2_007N",
+    "P2_008N",
+    "P2_009N",
+    "P2_010N",
+    "P2_011N"
+  ]
+}
